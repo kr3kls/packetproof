@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 640" width="1024" height="640" role="img" aria-label="PacketProof">
+<rect width="1024" height="640" rx="82" fill="#0B0D10"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="#F4F7FB" stroke-width="16" d="M465 373 L512 202 L559 373 M481 319 L543 319 L492 279 H532 L481 319 M468 370 L543 319 M556 370 L481 319"/>
+  <circle cx="512" cy="187" r="20" fill="#4DA3FF"/>
+  <g stroke="#4DA3FF" stroke-width="17">
+    <path id="waves" d="M470 144 A60 60 0 0 0 470 230 M438 113 A104 104 0 0 0 438 261 M407 82 A148 148 0 0 0 407 292"/>
+    <use href="#waves" transform="translate(1024) scale(-1 1)"/>
+  </g>
+</g>
+<g fill="none" stroke="#4DA3FF" stroke-width="14" stroke-linecap="round">
+<path id="brace" d="M150 112 C94 112 140 218 82 218 C140 218 94 324 150 324"/>
+<use href="#brace" transform="translate(384) scale(-1 1)"/>
+<use href="#brace" x="640"/>
+<use href="#brace" transform="translate(1024) scale(-1 1)"/>
+</g>
+<g fill="#F4F7FB" text-anchor="middle">
+<g font-family="Georgia,serif" font-style="italic" font-size="139">
+<text x="191" y="264">P</text>
+<text x="831" y="262">Q</text>
+</g>
+<text x="516" y="536" font-family="Helvetica Neue,Arial,sans-serif" font-weight="bold" font-size="78" letter-spacing="5">PACKET<tspan fill="#4DA3FF">PROOF</tspan></text>
+</g>
+</svg>

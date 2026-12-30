@@ -1,0 +1,30 @@
+name: Native checks
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: packetproof
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: packetproof
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: FerriteFW/ferrite
+          ref: a6859551e48272c637498dae2465b8a7daee040f
+          path: ferrite
+          persist-credentials: false
+      - name: Check proof runner syntax
+        run: bash -n run-proofs.sh
+      - name: Check PacketProof formatting
+        run: rustfmt --edition 2021 --check --config skip_children=true src/*.rs udsp_shim/src/lib.rs
+      - name: Run native tests
+        run: cargo test --locked

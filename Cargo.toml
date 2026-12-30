@@ -1,0 +1,16 @@
+[package]
+name = "packetproof"
+version = "0.1.0"
+edition = "2021"
+license = "PolyForm-Noncommercial-1.0.0"
+
+[lints.rust]
+unexpected_cfgs = { level = "warn", check-cfg = ['cfg(crux)'] }
+
+[features]
+default = ["nmea", "ultimeter"]
+nmea = []
+ultimeter = []
+
+[dependencies]
+udsp = { path = "udsp_shim" }
